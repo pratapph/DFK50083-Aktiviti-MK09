@@ -6,12 +6,7 @@ import streamlit as st
 st.title("Kalkulator BMI Klinik")
 st.write("Sila masukkan berat dan tinggi pesakit untuk mengira BMI.")
 
-# ---------------------------------------------------
-# Input Pengguna
-# Nota: st.text_input digunakan (bukan st.number_input) supaya
-# staf boleh memasukkan sebarang teks, membolehkan ValueError
-# ditangkap apabila huruf/abjad dimasukkan.
-# ---------------------------------------------------
+
 berat_input = st.text_input("Berat (kg)")
 tinggi_input = st.text_input("Tinggi (meter)")
 
