@@ -1,0 +1,18 @@
+=== REKOD PESAKIT KLINIK ===
+
+Nama: Ahmad Bin Ali
+Berat: 68 kg | Tinggi: 1.70 m | BMI: 23.53 (Normal)
+
+Nama: Siti Nurhaliza
+Berat: 55 kg | Tinggi: 1.60 m | BMI: 21.48 (Normal)
+
+Nama: Kumar A/L Raja
+Berat: 82 kg | Tinggi: 1.75 m | BMI: 26.78 (Berlebihan Berat Badan)
+
+Nama: Lim Wei Ling
+Berat: 47 kg | Tinggi: 1.58 m | BMI: 18.82 (Normal)
+
+Nama: Farid Bin Zulkifli
+Berat: 95 kg | Tinggi: 1.72 m | BMI: 32.11 (Obes)
+
+=== TAMAT REKOD ===
